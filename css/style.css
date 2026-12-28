@@ -227,3 +227,7 @@ p { max-width: 58ch; }
     margin: 0 calc(-1 * var(--pad)) 1.5rem;  /* ocupa todo el ancho */
   }
 }
+/* Ocultar la foto antigua del hero */
+.hero__media img {
+  display: none;
+}
