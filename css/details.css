@@ -1,0 +1,47 @@
+.shot__more { position: absolute; left: 1.2rem; bottom: 1.2rem; z-index: 2; display: flex; align-items: center; gap: 1rem; padding: .5rem .5rem .5rem 1.4rem; font: 800 .95rem "Saira", sans-serif; font-stretch: 125%; color: #fff; background: rgb(10 10 11 / .72); border: 0; border-radius: 99px; cursor: pointer; overflow: hidden; isolation: isolate; white-space: nowrap; }
+.shot__more::before { content: ""; position: absolute; inset: 0; z-index: -1; background: #085777; transform: translateX(-101%); transition: transform .5s cubic-bezier(.8,0,.2,1); }
+.shot__more::after { content: "+"; display: grid; place-items: center; width: 2.3rem; height: 2.3rem; border-radius: 50%; background: #fff; color: #0d0e0f; font-size: 1.5rem; transition: rotate .5s; }
+.shot:hover .shot__more::before { transform: none; }
+.shot:hover .shot__more::after { rotate: 180deg; }
+.shot--tall .shot__more { left: 50%; translate: -50% 0; }
+
+.sheet { position: fixed; inset: 0; width: 100%; height: 100%; max-width: none; max-height: none; border: 0; padding: 0; overflow: hidden auto; overscroll-behavior: contain; background: #0b0c0d; color: #f3f1ec; }
+.stage { position: relative; height: 100svh; overflow: hidden; perspective: 900px; }
+.slices, .layer, .slice { position: absolute; inset: 0; }
+.slices { scale: 1.06; transition: translate .4s ease-out; }
+.slice { background-size: cover; background-position: center; }
+.stage::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgb(0 0 0 / .88), transparent 55%); pointer-events: none; }
+.ghost { position: absolute; top: 12%; left: 0; z-index: 1; white-space: nowrap; font-size: 24vw; font-weight: 900; font-stretch: 125%; line-height: 1; color: transparent; -webkit-text-stroke: 1px rgb(255 255 255 / .35); pointer-events: none; }
+.sheet h2 { position: absolute; left: var(--pad); right: var(--pad); bottom: 8rem; z-index: 2; font-size: clamp(2.6rem, 9vw, 9rem); font-stretch: 120%; }
+.sheet h2 span { display: inline-block; white-space: pre; transform-origin: bottom; }
+.sweep { position: absolute; top: 0; bottom: 0; left: 0; width: 100%; z-index: 3; background: #437687; transform: translateX(-101%); pointer-events: none; }
+.hud { position: absolute; left: var(--pad); right: var(--pad); bottom: 2rem; z-index: 2; display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; }
+.hud button { width: 3.4rem; height: 3.4rem; border-radius: 50%; border: 2px solid #fff; background: transparent; color: #fff; font-size: 1.4rem; cursor: pointer; transition: background .3s, color .3s; }
+.hud button:hover { background: #fff; color: #000; }
+.hud output { font-weight: 800; font-variant-numeric: tabular-nums; }
+.hud a { margin-left: auto; font-size: .75rem; opacity: .7; }
+
+.sheet__close { position: fixed; top: 1.2rem; right: 1.2rem; z-index: 5; width: 3.6rem; height: 3.6rem; border-radius: 50%; border: 0; background: rgb(10 10 11 / .75); cursor: pointer; transition: background .3s, rotate .5s; }
+.sheet__close::before, .sheet__close::after { content: ""; position: absolute; left: 25%; width: 50%; top: calc(50% - 1px); height: 2px; background: #fff; rotate: 45deg; }
+.sheet__close::after { rotate: -45deg; }
+.sheet__close:hover { background: #d5001c; rotate: 90deg; }
+
+.sheet__body { display: grid; gap: 3rem; padding: 6rem var(--pad) 8rem; }
+.sheet__story p { font-size: clamp(1.3rem, 2.4vw, 2.2rem); max-width: 38ch; margin-bottom: 1.5rem; line-height: 1.35; }
+.sheet__stats dd { font-size: clamp(3rem, 8vw, 7rem); }
+.sheet__spec { display: flex; flex-wrap: wrap; gap: 1rem 3rem; }
+.sheet__spec dt { font-size: .85rem; opacity: .7; }
+.sheet__spec dd { font-weight: 800; font-size: 1.3rem; }
+.sheet__facts { list-style: none; counter-reset: f; }
+.sheet__facts li { padding: 1.3rem 0; border-top: 1px solid #ffffff40; font-size: clamp(1.1rem, 2vw, 1.6rem); font-weight: 600; }
+.reveal { opacity: 0; translate: 0 60px; transition: opacity .7s, translate .7s cubic-bezier(.2,.8,.2,1); }
+.reveal.in { opacity: 1; translate: 0 0; }
+/* smaller red buttons */
+.shot__more { background: #848484; font-size: .75rem; gap: .6rem; padding: .25rem .25rem .25rem .9rem; left: .8rem; bottom: .8rem; }
+.shot__more::after { width: 1.5rem; height: 1.5rem; font-size: 1rem; color: #437687; }
+.shot__more::before { background: #437687; }
+
+.sheet__close { width: 2.4rem; height: 2.4rem; background: #437687; }
+.sheet__close:hover { background: #8f0013; }
+.hud button { display: none; }
+.stage { cursor: pointer; }

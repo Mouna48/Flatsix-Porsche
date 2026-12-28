@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Flat Six: a road through Porsche history</title>
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <meta name="description" content="An unofficial fan project: Porsche from the 356 to the 911 Turbo S.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Saira:ital,wdth,wght@0,50..125,100..900;1,50..125,100..900&display=swap" rel="stylesheet">  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/details.css">
+</head>
+<body>
+
+  <div class="ignition" aria-hidden="true">
+    <div class="ignition__bar"><span></span></div>
+    <p class="ignition__rpm"><b>0</b> rpm</p>
+  </div>
+
+  <nav class="nav" aria-label="Chapters">
+   <a href="#top" class="nav__brand">
+  <svg viewBox="4 8 40 32" width="30" height="24" fill="currentColor" aria-hidden="true">
+    <path d="M6 12h14v6H6zM6 21h14v6H6zM6 30h14v6H6zM28 13h14v6H28zM28 22h14v6H28zM28 31h14v6H28zM21 9h6v30h-6z"/>
+  </svg>
+  Flat Six
+</a>
+    <div class="nav__links">
+      <a href="#c356">356</a>
+      <a href="#c911">911</a>
+      <a href="#turbo">Turbo</a>
+      <a href="#legends">Legends</a>
+      <a href="#compare">Compare</a>
+    </div>
+  </nav>
+
+  <aside class="tach" aria-hidden="true">
+    <svg viewBox="0 0 200 200">
+      <circle cx="100" cy="100" r="96" class="tach__face"/>
+      <g id="tachTicks"></g>
+      <g id="tachNeedle"><path d="M97 112 L99.3 24 L100.7 24 L103 112 Z"/></g>
+      <circle cx="100" cy="100" r="9" class="tach__hub"/>
+      <text x="100" y="156" id="tachYear">1948</text>
+    </svg>
+  </aside>
+
+  <main id="top">
+
+    <header class="hero" data-paint="#0d0e0f" data-ink="#f3f1ec" data-year="1948">
+      <div class="hero__media" data-img="hero">
+        <video class="hero__video" muted loop playsinline preload="metadata"></video>
+      </div>
+      <h1 class="hero__title">
+        <span class="line"><span>Seventy-seven</span></span>
+        <span class="line"><span>years, flat out</span></span>
+      </h1>
+      <p class="hero__sub">From a sawmill in Gmünd to a 711 PS hybrid Turbo. Scroll to drive.</p>
+    </header>
+
+    <section class="chapter chapter--356" id="c356" data-paint="#b8bbb6" data-ink="#141514" data-year="1948">
+      <h2 class="giant" aria-label="356"><span>356</span></h2>
+      <figure class="shot shot--wide" data-img="p356"></figure>
+      <div class="story">
+        <p class="lead">The first car to carry the Porsche name was light, rounded and slow by today's numbers.</p>
+        <p>Ferry Porsche could not find the sports car he wanted, so he built it. The first 356 used a small air-cooled engine based on Volkswagen parts. Early bodies were shaped by hand in aluminium.</p>
+        <dl class="stats">
+          <div><dt>Power, No. 1 Roadster</dt><dd><span data-count="35">35</span> PS</dd></div>
+          <div><dt>Built until</dt><dd>1965</dd></div>
+          <div><dt>Cars made, about</dt><dd><span data-count="76000">76,000</span></dd></div>
+        </dl>
+      </div>
+      <figure class="shot shot--tall" data-img="p356b"></figure>
+    </section>
+
+    <section class="chapter rename" id="c911" data-paint="#12382b" data-ink="#f0ead8" data-year="1964">
+      <p class="rename__intro">It was going to be called the 901.</p>
+      <h2 class="rename__number" aria-label="911">
+        <span>9</span><span class="reel"><span class="reel__strip"><i>0</i><i>1</i></span></span><span>1</span>
+      </h2>
+      <p class="rename__why">Peugeot objected to car names with a zero in the middle. Porsche swapped one digit and kept the shape for six decades.</p>
+      <figure class="shot shot--wide" data-img="p911"></figure>
+      <dl class="stats">
+        <div><dt>Flat-six</dt><dd>2.0 L</dd></div>
+        <div><dt>Power</dt><dd><span data-count="130">130</span> PS</dd></div>
+        <div><dt>Engine position</dt><dd>Rear</dd></div>
+      </dl>
+    </section>
+
+    <section class="turbo" id="turbo" data-paint="#14233c" data-ink="#eef2f7" data-year="1975">
+      <div class="turbo__track">
+        <div class="turbo__intro">
+          <h2 class="turbo__word">Turbo</h2>
+          <p>One word that changed the 911. Keep scrolling to move through four generations.</p>
+        </div>
+        <article class="gen" data-year="1975">
+          <figure class="shot" data-img="t930"></figure>
+          <h3>930</h3>
+          <p>Wide hips, a huge rear wing and a long pause before all the power arrived at once.</p>
+          <dl class="stats"><div><dt>Power</dt><dd>260 PS</dd></div><div><dt>0–100 km/h</dt><dd>5.5 s</dd></div><div><dt>Top speed</dt><dd>250 km/h</dd></div></dl>
+        </article>
+        <article class="gen" data-year="1991">
+          <figure class="shot" data-img="t964"></figure>
+          <h3>964</h3>
+          <p>A smoother body over a developed version of the old 3.3 litre engine.</p>
+          <dl class="stats"><div><dt>Power</dt><dd>320 PS</dd></div><div><dt>0–100 km/h</dt><dd>5.0 s</dd></div><div><dt>Top speed</dt><dd>270 km/h</dd></div></dl>
+        </article>
+        <article class="gen" data-year="1995">
+          <figure class="shot" data-img="t993"></figure>
+          <h3>993</h3>
+          <p>Two turbos and all-wheel drive. The last air-cooled Turbo.</p>
+          <dl class="stats"><div><dt>Power</dt><dd>408 PS</dd></div><div><dt>0–100 km/h</dt><dd>4.5 s</dd></div><div><dt>Top speed</dt><dd>290 km/h</dd></div></dl>
+        </article>
+        <article class="gen" data-year="2025">
+          <figure class="shot" data-img="t992"></figure>
+          <h3>992 Turbo S</h3>
+          <p>A 3.6 litre flat-six with electric turbochargers. The most powerful production 911 at its launch.</p>
+          <dl class="stats"><div><dt>Power</dt><dd>711 PS</dd></div><div><dt>0–100 km/h</dt><dd>2.5 s</dd></div><div><dt>Top speed</dt><dd>322 km/h</dd></div></dl>
+        </article>
+      </div>
+    </section>
+
+    <section class="boost" data-paint="#0b0c0d" data-ink="#f3f1ec" data-year="1975">
+      <canvas class="boost__road" aria-hidden="true"></canvas>
+      <div class="boost__ui">
+        <h2>Feel the turbo lag</h2>
+        <p>Hold the pedal. Nothing much happens, then everything does.</p>
+        <div class="boost__meter" role="meter" aria-label="Boost pressure" aria-valuemin="0" aria-valuemax="1" aria-valuenow="0">
+          <output class="boost__value">0.00</output><span>bar</span>
+          <div class="boost__bar"><i></i></div>
+        </div>
+        <button type="button" class="pedal">Hold to accelerate</button>
+        <label class="sound"><input type="checkbox" id="soundToggle"> Turbo whistle sound</label>
+        <p class="boost__note">A playful simulation, not engineering data.</p>
+      </div>
+    </section>
+    <section class="engine" data-paint="#0f1a20" data-ink="#f3f1ec" data-year="1998">
+  <div class="engine__stick">
+    <h2>Air, then water</h2>
+    <svg class="engine__svg" viewBox="0 0 600 400" role="img" aria-label="Animated flat-six engine"></svg>
+    <p class="engine__air"><b>Air-cooled, until 1998.</b> A fan and metal fins carry the heat away. Simple, light, and with a sound of its own.</p>
+    <p class="engine__water"><b>Water-cooled, from the 996.</b> Coolant circles the engine and loses heat in radiators. Steadier temperatures allow more power and lower emissions.</p>
+  </div>
+</section>
+    <section class="legends" id="legends" data-paint="#c9ccce" data-ink="#101214" data-year="1986">
+      <h2 class="legends__title">Three that broke the rules</h2>
+      <article class="legend" data-year="1986" data-bg="#d8d5cc" data-fg="#141414">
+        <figure class="shot" data-img="l959"></figure>
+        <div class="legend__text"><h3>959</h3><p>A rolling laboratory: twin turbos, adjustable all-wheel drive and active suspension.</p>
+        <dl class="stats"><div><dt>Power</dt><dd>450 PS</dd></div><div><dt>0–100 km/h</dt><dd>3.7 s</dd></div><div><dt>Top speed</dt><dd>315 km/h</dd></div></dl></div>
+      </article>
+      <article class="legend" data-year="2003" data-bg="#4a4f54" data-fg="#f5f5f3">
+        <figure class="shot" data-img="lcgt"></figure>
+        <div class="legend__text"><h3>Carrera GT</h3><p>A naturally aspirated V10, a manual gearbox and a carbon-fibre chassis. 1,270 were built.</p>
+        <dl class="stats"><div><dt>Power</dt><dd>612 PS</dd></div><div><dt>0–100 km/h</dt><dd>3.9 s</dd></div><div><dt>Top speed</dt><dd>330 km/h</dd></div></dl></div>
+      </article>
+      <article class="legend" data-year="2013" data-bg="#0e1215" data-fg="#eef3f4">
+        <figure class="shot" data-img="l918"></figure>
+        <div class="legend__text"><h3>918 Spyder</h3><p>A V8 working with two electric motors. Exactly 918 were made.</p>
+        <dl class="stats"><div><dt>Power</dt><dd>887 PS</dd></div><div><dt>0–100 km/h</dt><dd>2.6 s</dd></div><div><dt>Top speed</dt><dd>345 km/h</dd></div></dl></div>
+      </article>
+    </section>
+
+    <section class="compare" id="compare" data-paint="#b9c4cc" data-ink="#10161c" data-year="2025">
+      <h2>Put two side by side</h2>
+      <div class="compare__pick">
+        <label>First car <select id="carA"></select></label>
+        <label>Second car <select id="carB"></select></label>
+      </div>
+      <div class="compare__rows" id="rows" aria-live="polite"></div>
+    </section>
+
+    <footer class="foot" data-paint="#0d0e0f" data-ink="#f3f1ec" data-year="2025">
+      <p class="foot__big">Keep it flat.</p>
+      <p>Unofficial fan project. Not affiliated with or endorsed by Porsche AG.</p>
+      <h2>Photo credits (Wikimedia Commons)</h2>
+      <ul id="credits"></ul>
+    </footer>
+  </main>
+
+  <script src="vendor/gsap.min.js"></script>
+  <script src="vendor/ScrollTrigger.min.js"></script>
+  <script src="vendor/lenis.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/media.js"></script>
+  <script src="js/boost.js"></script>
+  <script src="js/compare.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/details.js"></script>
+  <script src="js/i18n.js"></script>
+</body>
+</html>
