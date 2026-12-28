@@ -2,7 +2,7 @@
 
 Un viaje interactivo por la historia de Porsche, desde el 356 hasta el 911 Turbo S.
 
-**[Ver la web](https://mouna48.github.io/flat-six/)**
+**[Ver la web](https://mouna48.github.io/Flatsix-Porsche/)**
 
 > Proyecto no oficial, hecho por afición para mi portfolio. Sin relación con Porsche AG.
 
