@@ -213,3 +213,17 @@ p { max-width: 58ch; }
 .hud output { display: none; }
 .hero__video { display: block; opacity: 0; }
 .hero__video.is-ready { opacity: 1; }
+/* Móvil: el vídeo se ve entero y el texto va debajo */
+@media (max-width: 899px) {
+  .hero {
+    height: auto;
+    min-height: 0;
+    padding-top: 4.5rem;      /* hueco para el menú de arriba */
+    background: #0d0e0f;      /* fondo oscuro para el texto claro */
+  }
+  .hero__media {
+    position: relative;       /* deja de estar detrás del texto */
+    aspect-ratio: 16 / 9;     /* forma horizontal del vídeo */
+    margin: 0 calc(-1 * var(--pad)) 1.5rem;  /* ocupa todo el ancho */
+  }
+}
