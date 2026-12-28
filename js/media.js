@@ -20,7 +20,9 @@
   const video = document.querySelector('.hero__video');
   const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
   if (video && !reduced) {
-    video.addEventListener('canplay', () => { video.classList.add('is-ready'); video.play().catch(() => {}); }, { once: true });
+        video.muted = true;
+    video.addEventListener('playing', () => video.classList.add('is-ready'), { once: true });
+    addEventListener('touchstart', () => video.play().catch(() => {}), { once: true, passive: true });
     video.src = 'assets/hero.mp4';
   }
 

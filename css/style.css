@@ -211,3 +211,5 @@ p { max-width: 58ch; }
   .sheet .sheet__body { padding: 1.5rem 1.2rem 4rem; gap: 1.5rem; }
 }
 .hud output { display: none; }
+.hero__video { display: block; opacity: 0; }
+.hero__video.is-ready { opacity: 1; }
